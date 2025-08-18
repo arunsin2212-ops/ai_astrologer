@@ -2,8 +2,11 @@ import streamlit as st
 import requests
 import datetime
 
-HOROSCOPE_API = "http://127.0.0.1:8000/predict"
-ASK_API = "http://127.0.0.1:8000/ask"
+# HOROSCOPE_API_LOCAL = "http://127.0.0.1:8000/predict"
+# ASK_API_LOCAL= "http://127.0.0.1:8000/ask"
+
+HOROSCOPE_API = "https://ai-astrologer-0gx8.onrender.com/predict"
+ASK_API = "https://ai-astrologer-0gx8.onrender.com/ask"
 
 st.set_page_config(page_title="AI Horoscope", page_icon="✨", layout="centered")
 st.markdown("""
