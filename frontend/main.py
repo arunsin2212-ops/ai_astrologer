@@ -97,7 +97,7 @@ with tabs[1]:
     if not st.session_state.profile:
         st.info("📝 Enter your details to start chatting")
         name = st.text_input("Name")
-        dob = st.date_input("Date of Birth", key="chat_dob")
+        dob = st.date_input("Date of Birth", min_value=datetime.date(1900, 1, 1))
         tob = st.time_input("Time of Birth", key="chat_tob")
         pob = st.text_input("Place of Birth")
 
