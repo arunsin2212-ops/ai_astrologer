@@ -1,0 +1,13 @@
+fastapi 
+uvicorn 
+pydantic
+
+
+langchain
+langchain-core
+
+langchain-huggingface
+transformers
+huggingface-hub
+
+python-dotenv
