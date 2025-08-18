@@ -19,12 +19,17 @@ It combines Machine Learning, LLMs, and Streamlit UI to deliver a modern, conver
 ⚙️ Installation & Setup
 
 1️⃣ Clone the Repository
-git clone https://github.com/ARUN-CREATOR-SVG/ai_astrologer.git
+
+git clone https://github.com/ARUN-CREATOR-SVG/ai_astrologer.git 
+
 cd ai_astrologer
 
 2️⃣ Backend Setup (FastAPI)
+
 cd backend
+
 pip install -r requirements.txt
+
 uvicorn main:app --reload
 
 
