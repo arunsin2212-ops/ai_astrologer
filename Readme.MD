@@ -17,6 +17,7 @@ It combines Machine Learning, LLMs, and Streamlit UI to deliver a modern, conver
 
 
 ⚙️ Installation & Setup
+
 1️⃣ Clone the Repository
 git clone https://github.com/ARUN-CREATOR-SVG/ai_astrologer.git
 cd ai_astrologer
@@ -60,14 +61,14 @@ Create Render web service:
 Add Environment Variables
 
 | Key                      | Value                    |
-|--------------------------|--------------------------|      |
+|--------------------------|--------------------------|      
 | HUGGINGFACEHUB_API_TOKEN | your_huggingface_api_key |
 
 
 Click Deploy 🚀
 
 After deploying:
-# Replace localhost URLs with your Render deployment URL
+Replace localhost URLs with your Render deployment URL
 API_BASE_URL = "https://your-app-name.onrender.com"
 
 📸 Screenshots
