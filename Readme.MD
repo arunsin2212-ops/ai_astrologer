@@ -3,6 +3,13 @@
 AI Astrologer is an AI-powered astrology assistant that predicts horoscopes based on user details (Name, Date of Birth, Time of Birth, Place of Birth) and provides interactive chat support.
 It combines Machine Learning, LLMs, and Streamlit UI to deliver a modern, conversational astrology experience.
 
+## 🚀 Live Demo
+
+🔗 **App Link**: [AIAstro on Streamlit](https://aiastro.streamlit.app/)
+
+
+
+
 ✨ Features
 
 📅 Horoscope Prediction using Date, Time, and Place of Birth.
